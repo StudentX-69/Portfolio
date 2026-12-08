@@ -50,4 +50,13 @@ export const PROJECTS = [
      "A responsive, interactive web-based Snake game featuring real-time score tracking, time monitoring, and classic grid-based gameplay.",
     liveUrl: "https://studentx-69.github.io/Snake-Game/",
   },
+   {
+    id: 3,
+    side: "right",
+    title: "Nova",
+    tag: "Featured Project",
+    description:
+     "AI Productivity Platform (Fictional web app assignment work by Sankar Group)",
+    liveUrl: "https://nova-seven-ochre.vercel.app/",
+  },
 ];

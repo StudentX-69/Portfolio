@@ -99,7 +99,7 @@ export default function HeroSection() {
             letterSpacing: "0.02em",
           }}
         >
-          I'm a Front-end Developer.
+          I'm a Full-Stack Developer (MERN).
         </h1>
 
         {/* Bio */}

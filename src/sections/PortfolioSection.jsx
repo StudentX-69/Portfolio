@@ -2,10 +2,12 @@ import ProjectCard from "../components/ProjectCard";
 import { PROJECTS } from "../assets/data";
 import imgProjectScreen from "../assets/queueless.png";
 import imgSnakeScreen from "../assets/snake.png";
+import imgNovaScreen from "../assets/nova.png";
 
 const screenMap = {
   1: imgProjectScreen,
   2: imgSnakeScreen,
+  3: imgNovaScreen,
 };
 
 export default function PortfolioSection() {
